@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Products</title>
+</head>
+<body>
+    <header>
+      <nav
+        class="h-20 bg-emerald-700 px-[5%] flex items-center justify-between fixed top-0 left-0 right-0 z-[1001]"
+      >
+        <h1
+          class="text-3xl font-black text-yellow-500 transition-all duration-500 hover:text-white relative after:absolute after:content-[''] after:-bottom-[2px] after:w-0 after:left-0 after:bg-white after:h-0.5 hover:after:w-[120px] after:transition-all after:duration-500"
+        >
+          I3Center
+        </h1>
+        <ul class="flex gap-5">
+          <li class="text-xl text-yellow-500 font-bold">
+            <a href="pages/login.html">Login</a>
+          </li>
+          <li class="text-xl text-yellow-500 font-bold">
+            <a href="../index.html">Home</a>
+          </li>
+          <li class="text-xl text-yellow-500 font-bold">
+            <a href="pages/todolist.html">ToDoList</a>
+          </li>
+          <li class="text-xl text-yellow-500 font-bold">
+            <a href="pages/cart.html">Cart <i class="bx bx-cart"></i></a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <div class="course grid grid-cols-4 gap-[20px] py-[10px] px-[5%]"></div>
+    <script src="../js/product.js"></script>
+</body>
+</html>

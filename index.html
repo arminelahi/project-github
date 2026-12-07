@@ -1,11 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>I3Center</title>
+  </head>
+  <body>
+    <header>
+      <nav
+        class="h-20 bg-emerald-700 px-[5%] flex items-center justify-between fixed top-0 left-0 right-0 z-[1001]"
+      >
+        <h1
+          class="text-3xl font-black text-yellow-500 transition-all duration-500 hover:text-white relative after:absolute after:content-[''] after:-bottom-[2px] after:w-0 after:left-0 after:bg-white after:h-0.5 hover:after:w-[120px] after:transition-all after:duration-500"
+        >
+          I3Center
+        </h1>
+        <ul class="flex gap-5">
+          <li class="text-xl text-yellow-500 font-bold">
+            <a href="pages/login.html">Login</a>
+          </li>
+          <li class="text-xl text-yellow-500 font-bold">
+            <a href="pages/products.html">Product</a>
+          </li>
+          <li class="text-xl text-yellow-500 font-bold">
+            <a href="pages/todolist.html">ToDoList</a>
+          </li>
+          <li class="text-xl text-yellow-500 font-bold">
+            <a href="pages/cart.html">Cart <i class="bx bx-cart"></i></a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <section
+      class="banner w-[80%] h-[70vh] relative rounded-[24px] overflow-hidden mt-[100px] m-auto"
+    >
+      <img class="active" src="assets/media/image/1.jpg" alt="" />
+      <img src="assets/media/image/2.jpg" alt="" />
+      <img src="assets/media/image/3.jpg" alt="" />
+      <img src="assets/media/image/4.jpg" alt="" />
+      <img src="assets/media/image/5.jpg" alt="" />
+      <i class="bx bx-left-arrow-alt left"></i>
+      <i class="bx bx-right-arrow-alt right"></i>
+    </section>
+    <script src="js/script.js"></script>
+  </body>
 </html>

@@ -3,9 +3,74 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>I3Center | Cart</title>
   </head>
-  <body>
+
+  <body class="min-h-screen bg-slate-950 text-white p-5 md:p-10">
+    <main class="max-w-7xl mx-auto mt-10">
+      <!-- Header -->
+      <div
+        class="flex flex-col sm:flex-row justify-between items-center gap-5 mb-10"
+      >
+        <div>
+          <h1 class="text-4xl font-black text-emerald-400">My Shopping Cart</h1>
+          <p class="text-slate-400 mt-2">Manage your shopping products</p>
+        </div>
+
+        <a
+          href="../index.html"
+          class="bg-emerald-600 hover:bg-emerald-500 px-6 py-3 rounded-xl font-bold transition-all duration-300 hover:-translate-y-1 shadow-lg shadow-emerald-900/30"
+        >
+          Back To Home
+        </a>
+      </div>
+
+      <!-- Cart Table -->
+      <div
+        class="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden shadow-2xl"
+      >
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[750px]">
+            <thead>
+              <tr class="bg-emerald-700 text-yellow-300">
+                <th class="p-5 font-black text-sm uppercase tracking-wider">
+                  ID
+                </th>
+                <th class="p-5 font-black text-sm uppercase tracking-wider">
+                  Title
+                </th>
+                <th class="p-5 font-black text-sm uppercase tracking-wider">
+                  Image
+                </th>
+                <th class="p-5 font-black text-sm uppercase tracking-wider">
+                  Price
+                </th>
+                <th class="p-5 font-black text-sm uppercase tracking-wider">
+                  Quantity
+                </th>
+                <th class="p-5 font-black text-sm uppercase tracking-wider">
+                  Total
+                </th>
+              </tr>
+            </thead>
+
+            <tbody
+              class="[&>tr]:border-b [&>tr]:border-slate-800 [&>tr]:transition-all [&>tr]:duration-300 [&>tr:hover]:bg-slate-800/80 [&_td]:p-5 [&_td]:text-sm [&_td]:text-slate-300 [&_td>img]:w-16 [&_td>img]:h-16 [&_td>img]:object-cover [&_td>img]:rounded-xl [&_td>img]:border [&_td>img]:border-slate-700"
+            ></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div
+        class="mt-8 flex justify-between items-center text-slate-500 text-sm"
+      >
+        <p>© 2026 I3Center</p>
+        <p class="text-emerald-400 font-bold">Secure Shopping</p>
+      </div>
+    </main>
+
     <script src="../js/cart.js"></script>
   </body>
 </html>

@@ -12,9 +12,6 @@ const tBodyEl = document.querySelector("tbody");
         <td>${cr?.price}</td>
         <td>${cr?.quantity}</td>
         <td>${cr?.total}</td>
-        <td>${cr?.discountPercentage}</td>
-        <td>${cr?.discountedTotal}</td>
-
         </tr>`;
     });
   } catch (error) {

@@ -21,3 +21,4 @@ const tBodyEl = document.querySelector("tbody");
     console.log(error);
   }
 })();
+
